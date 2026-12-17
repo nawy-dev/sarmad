@@ -1,6 +1,7 @@
 import { useEffect } from "react";
 import { BrandHeader } from "./components/BrandHeader";
 import { DedicationCard } from "./components/DedicationCard";
+import { DhikrSection } from "./components/DhikrSection";
 import { InstallAction } from "./components/InstallAction";
 import { ReadingContent } from "./components/ReadingContent";
 import { useDedicationName } from "./hooks/useDedicationName";
@@ -36,6 +37,8 @@ export default function App() {
         <BrandHeader />
         <main className="main-content">
           <DedicationCard name={name} maxLength={maxLength} onNameChange={updateName} />
+
+          <DhikrSection />
 
           <ReadingContent />
         </main>
