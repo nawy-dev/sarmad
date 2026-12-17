@@ -1742,3 +1742,27 @@ input {
     display: none !important;
   }
 }
+
+/* Dhikr: tasbih + morning/evening adhkar (local-only) */
+.dhikr-section{width:min(100%,690px);margin-top:35px;padding:30px 18px;border-block:1px solid rgba(151,169,145,.28);text-align:center}
+.dhikr-intro{margin:0 auto 18px;max-width:520px;color:#718071;font-size:14px;line-height:1.9}
+.tasbih-phrases,.tasbih-goals,.adhkar-tabs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-bottom:12px}
+.dhikr-chip{padding:8px 14px;border:1px solid #d8dfd3;border-radius:999px;background:rgba(251,250,245,.7);color:#55735a;cursor:pointer;font-size:14px}
+.dhikr-chip--active{background:#285b42;border-color:#285b42;color:#fffdf7}
+.tasbih-button{position:relative;display:flex;width:min(280px,80vw);aspect-ratio:1;margin:14px auto 10px;flex-direction:column;align-items:center;justify-content:center;gap:6px;border:1px solid #c9d6c2;border-radius:50%;background:conic-gradient(rgba(82,118,93,.22) var(--tasbih-progress,0%),rgba(251,250,245,.9) 0);color:#294d37;cursor:pointer;touch-action:manipulation}
+.tasbih-button:active{transform:scale(.985)}
+.tasbih-button--done{border-color:#285b42}
+.tasbih-phrase{font-family:"Amiri","IBM Plex Sans Arabic",serif;font-size:26px;line-height:1.6;padding-inline:24px}
+.tasbih-count{font-size:52px;font-weight:700;line-height:1}
+.tasbih-hint{color:#718071;font-size:13px}
+.tasbih-actions,.adhkar-list-head{display:flex;align-items:center;justify-content:space-between;gap:10px;max-width:520px;margin:0 auto 18px;color:#718071;font-size:13px}
+.dhikr-reset{display:inline-flex;align-items:center;gap:5px;border:0;background:none;color:#55735a;cursor:pointer;font-size:13px}
+.adhkar-list{display:flex;flex-direction:column;gap:10px;text-align:start}
+.adhkar-item{display:flex;width:100%;flex-direction:column;gap:10px;padding:16px 18px;border:1px solid #dfe6da;border-radius:18px;background:rgba(251,250,245,.72);color:#31533b;cursor:pointer;text-align:start;touch-action:manipulation}
+.adhkar-item--done{opacity:.62;border-color:#b9cdb2}
+.adhkar-text{font-family:"Amiri","IBM Plex Sans Arabic",serif;font-size:20px;line-height:2}
+.adhkar-meta{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.adhkar-source{color:#83927f;font-size:12px}
+.adhkar-count{padding:3px 11px;border:1px solid #d8dfd3;border-radius:999px;color:#55735a;font-size:13px;white-space:nowrap}
+.dhikr-note{margin:2px 0 0;color:#8b9688;font-size:12px;line-height:1.8;text-align:center}
+@media(max-width:640px){.dhikr-section{padding:25px 5px}.adhkar-text{font-size:19px}}
